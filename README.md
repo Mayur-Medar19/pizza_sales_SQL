@@ -35,5 +35,4 @@ The findings are compiled in a PDF report that includes the SQL queries and thei
 ## 📌 Learn More
 
 you can find this project on my github: 
-You can find this project and others on my GitHub:  
-[Your GitHub Repository Link]
+(https://github.com/Mayur-Medar19/pizza_sales_SQL/blob/b1f5e2111eab8e2d8cb45dde971893cef9c2020a/pizza%20sales%20analysis.pdf)
